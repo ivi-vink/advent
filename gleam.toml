@@ -1,0 +1,4 @@
+name = 'advent'
+
+[dependencies]
+gleam_stdlib = ">= 1.2.0 and < 2.0.0"
