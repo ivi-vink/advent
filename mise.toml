@@ -1,2 +1,13 @@
 [tools]
 gleam = "latest"
+
+[tasks.build]
+description = "Compile the advent escript"
+run = "gleam export escript"
+sources = ["src/**/*.gleam", "gleam.toml", "manifest.toml"]
+outputs = ["advent"]
+
+[tasks.install]
+description = "Build and install advent to ~/.local/bin"
+depends = ["build"]
+run = "install -m 755 advent ~/.local/bin/advent"
