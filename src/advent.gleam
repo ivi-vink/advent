@@ -1,6 +1,7 @@
 import advent/cli.{die}
 import advent/day01
 import advent/day02
+import advent/day03
 import advent/fetch
 import advent/input
 import argv
@@ -77,6 +78,8 @@ fn solve(args: List(String)) -> Nil {
     1, 2 -> day01.part2
     2, 1 -> day02.part1
     2, 2 -> day02.part2
+    3, 1 -> day03.part1
+    3, 2 -> day03.part2
     _, _ -> die("no solver for day " <> day <> " part " <> int.to_string(part))
   }
   case input.load(dir, n) {

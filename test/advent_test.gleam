@@ -1,5 +1,6 @@
 import advent/day01
 import advent/day02
+import advent/day03
 import gleeunit
 
 pub fn main() {
@@ -25,4 +26,47 @@ pub fn day02_part2_examples_test() {
   assert day02.part2("vrvbvg") == "33"
   assert day02.part2("groovyyoyo") == "55"
   assert day02.part2("roygbvroygbvroygbv") == "103"
+}
+
+pub fn day03_part1_examples_test() {
+  // one square each
+  assert day03.part1("#...#\n.....\n.....\n.....\n#...#\n") == "1"
+  assert day03.part1(".#..#\n.....\n.....\n.#..#\n.....\n") == "1"
+  assert day03.part1(".....\n.....\n.##..\n.##..\n.....\n") == "1"
+  assert day03.part1("#.###\n.##.#\n##.##\n.#.#.\n.##.#\n") == "1"
+  // two squares each
+  assert day03.part1("#..#\n.##.\n.##.\n#..#\n") == "2"
+  assert day03.part1("#...#\n.....\n..#.#\n.....\n#.#.#\n") == "2"
+  assert day03.part1(
+      "#...#..\n.......\n..#...#\n.......\n#...#..\n.......\n..#...#\n",
+    )
+    == "2"
+  assert day03.part1(".##..\n.##.#\n.....\n#.##.\n..##.\n") == "2"
+  assert day03.part1("#.#.#\n.....\n#.#.#\n.....\n#.#.#\n") == "5"
+  assert day03.part1("#####\n#####\n#####\n#####\n#####\n") == "30"
+}
+
+pub fn day03_part2_examples_test() {
+  // one square each
+  assert day03.part2("#...#\n.....\n.....\n.....\n#...#\n") == "1"
+  assert day03.part2(".#...\n....#\n.....\n#....\n...#.\n") == "1"
+  assert day03.part2("..#..\n.....\n#...#\n.....\n..#..\n") == "1"
+  assert day03.part2(
+      "....#..\n.......\n#......\n.......\n......#\n.......\n..#....\n",
+    )
+    == "1"
+  // six squares each
+  assert day03.part2(
+      "#..#..#\n.......\n.......\n#..#..#\n.......\n.......\n#..#..#\n",
+    )
+    == "6"
+  assert day03.part2(
+      "..#....\n....#..\n.#....#\n...#...\n#....#.\n..#....\n....#..\n",
+    )
+    == "6"
+  assert day03.part2("#.###\n.##.#\n##.##\n.#.#.\n.##.#\n") == "5"
+  assert day03.part2(
+      "#######\n#######\n#######\n#######\n#######\n#######\n#######\n",
+    )
+    == "196"
 }
